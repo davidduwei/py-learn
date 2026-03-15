@@ -8,3 +8,5 @@ def describe_pet(animal_type, pet_name):
 # 按照位置传递参数
 describe_pet("hamster", "Harry")
 describe_pet("dog", "Willie")
+
+print(describe_pet.__doc__)
