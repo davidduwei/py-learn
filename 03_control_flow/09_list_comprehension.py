@@ -11,5 +11,5 @@ print(even_numbers)
 
 # 嵌套列表推导式
 matrix = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
-flattened = [num for row in matrix for num in row]
+flattened = [{num: num**2} for row in matrix if len(row) % 2 == 1 for num in row]
 print(flattened)
