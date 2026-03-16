@@ -21,6 +21,7 @@ def slow_function(n):
         total += i
     return total
 
+# slow_function = timing_decorator(slow_function)
 # 调用被装饰的函数
 result = slow_function(1000000)
 print("结果:", result)

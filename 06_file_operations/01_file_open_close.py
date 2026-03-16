@@ -1,15 +1,22 @@
 # 01_file_open_close.py
-
 # 打开文件（默认模式为'r'，只读）
-file = open("example.txt", "r")
+import os
+
+
+try:
+    file = open("example.txt", "r")
+    file.close()
+except Exception as e:
+    print(f"Error: {e}")
 
 # 关闭文件
-file.close()
 
 # 使用with语句（推荐）
-with open("example.txt", "r") as file:
+if not os.path.exists("example.txt"):
+    with open("example.txt", "r") as file:
+        file.write('Hello World!')
+        print("File created successfully.")
     # 在这里操作文件
-    pass
 # 文件会自动关闭
 
 # 打开模式

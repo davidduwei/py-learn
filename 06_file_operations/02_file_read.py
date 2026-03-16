@@ -19,7 +19,6 @@ with open("example.txt", "r") as file:
 with open("example.txt", "r") as file:
     lines = file.readlines()
     print(lines)
-
-# 遍历列表
+    # 遍历列表
 for line in lines:
     print(line.strip())
