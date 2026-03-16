@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "file": "style.css",
+  "sources": ["../src/style.css"],
+  "sourcesContent": ["/* CSS styles */\nbody {\n    font-family: Arial, sans-serif;\n    margin: 0;\n    padding: 0;\n    background-color: #f0f0f0;\n}\n\nh1 {\n    color: #333;\n    text-align: center;\n    padding: 20px;\n}\n"],
+  "mappings": "AAAA;EACI,cAAc;EACD,MAAM;EACN,QAAQ;EACR,KAAK;EACL,OAAO;EACF,IAAI;EACJ,MAAM;EACN,QAAQ;EACR,KAAK;EACL,OAAO"
+}

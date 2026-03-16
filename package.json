@@ -1,0 +1,13 @@
+{
+  "name": "webpack-upload",
+  "version": "1.0.0",
+  "description": "Move and upload sourcemap files",
+  "main": "webpack-upload.ts",
+  "scripts": {
+    "test": "node test-upload.js"
+  },
+  "dependencies": {
+    "archiver": "^6.0.1",
+    "axios": "^1.6.2"
+  }
+}
